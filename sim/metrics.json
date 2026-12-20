@@ -1,0 +1,33 @@
+{
+  "dataset": "CIFAR-10",
+  "model": "ViT-Base/16 (aaraki/vit-base-patch16-224-in21k-finetuned-cifar10)",
+  "quantized_gemm_layers": 73,
+  "eval_samples": 10000,
+  "fp32_acc": 97.88,
+  "int8_acc": 97.88,
+  "acc_drop": 0.0,
+  "sample8_labels": [
+    3,
+    8,
+    8,
+    0,
+    6,
+    6,
+    1,
+    6
+  ],
+  "sample8_int8_preds": [
+    3,
+    8,
+    8,
+    0,
+    6,
+    6,
+    1,
+    6
+  ],
+  "mlp_tile_mult": 60027,
+  "mlp_tile_shift": 22,
+  "fc_tile_mult": 48091,
+  "fc_tile_shift": 25
+}

@@ -1,0 +1,23 @@
+# Datasets and downloaded checkpoints (large binaries)
+sim/data/
+*.tar.gz
+*.pth
+*.pt
+*.bin
+
+# Simulation waveforms and build artifacts
+*.vcd
+*.fst
+*.wlf
+obj_dir/
+work/
+transcript
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
